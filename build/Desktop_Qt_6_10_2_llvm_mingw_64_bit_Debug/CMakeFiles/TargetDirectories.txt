@@ -1,9 +1,0 @@
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/PokemonDamageCalc.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/edit_cache.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/rebuild_cache.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/list_install_components.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/install.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/install/local.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/install/strip.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/PokemonDamageCalc_autogen_timestamp_deps.dir
-C:/Users/baoph/OneDrive/Desktop/Projects/C++/PokemonDamageCalc/build/Desktop_Qt_6_10_2_llvm_mingw_64_bit_Debug/CMakeFiles/PokemonDamageCalc_autogen.dir
